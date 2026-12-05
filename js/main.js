@@ -90,6 +90,11 @@ const education = [
     dates: "Sep 2020 - Aug 2023",
   },
   {
+    institution: "Microsoft",
+    credential: "Microsoft Certified: Power BI Data Analyst Associate (PL-300)",
+    dates: "2026",
+  },
+  {
     institution: "Google (Coursera)",
     credential: "Google Data Analytics & Advanced Data Analytics Certificates",
   },

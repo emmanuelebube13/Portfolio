@@ -27,7 +27,7 @@
   <link rel="stylesheet" href="css/home.css?v=20261115d" />
   <link rel="stylesheet" href="css/sb-panel.css?v=20261115d" />
   <link rel="stylesheet" href="css/work.css?v=20261115d" />
-  <link rel="stylesheet" href="css/hfx.css?v=20261125a" />
+  <link rel="stylesheet" href="css/hfx.css?v=20261205a" />
 </head>
 <body>
 
@@ -84,7 +84,7 @@
       <!-- ========== INTRO ========== -->
       <section class="intro animate-fade-in-up" aria-labelledby="intro-name">
         <div class="intro-text">
-          <p class="intro-eyebrow">Halifax, NS &middot; Open to data roles</p>
+          <p class="intro-eyebrow">Halifax, NS &middot; Open to data roles &middot; Power BI certified (PL-300)</p>
           <h1 class="intro-name" id="intro-name">Emmanuel Mbachu</h1>
           <p class="intro-roles">
             <span>Data Analytics</span><span aria-hidden="true">&middot;</span>
@@ -147,6 +147,44 @@
           <h2 class="section-title" id="work-heading">Selected work</h2>
           <p class="section-subtitle">Seven projects, each with something you can open, explore or run.</p>
         </div>
+
+        <p class="work-feature-label">Featured &middot; Power BI dashboard</p>
+        <section class="hfx" id="work-ns-property" aria-labelledby="pbi-feature-name">
+          <div class="hfx-media">
+            <div class="hfx-bar">
+              <span class="hfx-live"><span class="hfx-dot" aria-hidden="true"></span>Published</span>
+              <span class="hfx-url">app.powerbi.com &middot; NS Property &amp; Parcel Sales</span>
+            </div>
+            <a class="hfx-view" href="pbi-property-sales.html" data-pbi-trigger aria-label="Open the live NS Property Power BI report">
+              <img class="hfx-shot is-active"
+                   src="images/work/ns-property.jpg"
+                   alt="Power BI page comparing Halifax communities by median sale price and repeat sales, with a sales volume breakdown tree"
+                   width="957" height="600" />
+            </a>
+          </div>
+
+          <div class="hfx-body">
+            <p class="hfx-track">Power BI &middot; Data Modeling &middot; DAX</p>
+            <h3 class="hfx-name" id="pbi-feature-name">NS Property &amp; Parcel Sales Intelligence</h3>
+            <p class="hfx-note">A three-page interactive Power BI report on 355K+ Nova Scotia property sales, pulled from the provincial open-data API. The data is shaped in Power Query, modelled as a star schema with a DAX date table, and laid out so a reader can start from the provincial picture and drill down to a single property, with satellite maps and Street View one click away.</p>
+
+            <dl class="hfx-stats" aria-label="Figures from the report">
+              <div><dt>Sales</dt><dd>355K+</dd></div>
+              <div><dt>Report pages</dt><dd>3</dd></div>
+              <div><dt>Years</dt><dd>2018&ndash;26</dd></div>
+            </dl>
+
+            <ul class="hfx-stack" aria-label="Tools">
+              <li>Power BI</li><li>DAX</li><li>Power Query (M)</li><li>Star schema</li><li>Socrata API</li>
+            </ul>
+
+            <div class="hfx-actions">
+              <button type="button" class="hfx-btn hfx-btn-primary" data-pbi-trigger>Open the live report</button>
+              <a class="hfx-btn" href="pbi-property-sales.html">How it was built</a>
+            </div>
+            <p class="hfx-fine">Built by a Microsoft Certified Power BI Data Analyst (PL-300).</p>
+          </div>
+        </section>
 
         <p class="work-feature-label">Featured &middot; live city map</p>
         <section class="hfx" id="work-halifax-twin" aria-labelledby="hfx-name">
@@ -232,29 +270,6 @@
         </section>
 
         <div class="work-grid">
-
-          <!-- NS Property -->
-          <article class="work-card" id="work-ns-property">
-            <a class="work-media" href="pbi-property-sales.html" data-pbi-trigger aria-label="Open the live NS Property Power BI report">
-              <img src="images/work/ns-property.jpg" alt="Power BI page comparing Halifax communities by median sale price and repeat sales, with a sales volume breakdown tree" loading="lazy" width="957" height="600" />
-              <span class="work-media-cta">Open the live report</span>
-            </a>
-            <div class="work-body">
-              <p class="work-track">Data Analytics &middot; Data Modeling</p>
-              <h3 class="work-title">NS Property &amp; Parcel Sales Intelligence</h3>
-              <p class="work-summary">355K+ Nova Scotia property sales pulled from the provincial open-data API, modelled as a star schema and published as a three-page interactive Power BI report.</p>
-              <ul class="work-points">
-                <li>Socrata API feed shaped in Power Query, non-market transfers filtered out</li>
-                <li>Star schema with a property dimension, sales fact and DAX date table</li>
-                <li>Median price, YoY growth, satellite maps and Street View drill-through</li>
-              </ul>
-              <ul class="work-stack" aria-label="Tools"><li>Power BI</li><li>DAX</li><li>Power Query (M)</li><li>Star schema</li></ul>
-              <div class="work-actions">
-                <button type="button" class="btn btn-orange work-btn" data-pbi-trigger>Open the live report</button>
-                <a class="work-link" href="pbi-property-sales.html">How it was built</a>
-              </div>
-            </div>
-          </article>
 
           <!-- TMU research -->
           <article class="work-card" id="work-research">
@@ -690,7 +705,7 @@
     <iframe class="sb-frame" id="sb-frame" title="Scalable Brain live system view"></iframe>
   </dialog>
 
-  <script src="js/main.js?v=20261115d"></script>
+  <script src="js/main.js?v=20261205a"></script>
   <script src="js/sb-live.js?v=20261115d"></script>
   <script src="js/hfx.js?v=20261125a"></script>
 </body>

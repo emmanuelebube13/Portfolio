@@ -285,3 +285,6 @@
   .hfx-view:hover .hfx-shot.is-active { transform: none; }
   .hfx-dot { animation: none; }
 }
+
+/* Buttons rendered as <button> (e.g. the Power BI feature's report trigger). */
+button.hfx-btn { cursor: pointer; font-family: inherit; }
